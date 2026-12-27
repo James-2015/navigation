@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="zh-CN">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>你小子导航 · 十六个入口</title>
+    <title>你小子导航 · 十七个入口</title>
     <!-- 清新风格，柔和阴影，卡片式导航 -->
     <style>
         * {
@@ -23,13 +23,11 @@
             padding: 2rem 1.5rem;
         }
 
-        /* 主容器 */
         .navigation-container {
             max-width: 1200px;
             width: 100%;
         }
 
-        /* 头部标题区 */
         .header {
             text-align: center;
             margin-bottom: 3rem;
@@ -67,7 +65,6 @@
             padding-bottom: 0.5rem;
         }
 
-        /* 网格卡片布局 */
         .nav-grid {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
@@ -75,7 +72,6 @@
             margin-top: 0.5rem;
         }
 
-        /* 卡片样式 */
         .nav-card {
             background: rgba(255, 255, 255, 0.8);
             backdrop-filter: blur(4px);
@@ -95,7 +91,6 @@
             border-color: #d6e2f0;
         }
 
-        /* 卡片内部链接区域 */
         .card-link {
             text-decoration: none;
             color: inherit;
@@ -106,7 +101,6 @@
             transition: background 0.2s;
         }
 
-        /* 图标装饰 */
         .card-icon {
             font-size: 2.4rem;
             margin-bottom: 1.2rem;
@@ -140,7 +134,6 @@
             margin-left: 0.25rem;
         }
 
-        /* 功能描述文字 */
         .card-desc {
             font-size: 0.9rem;
             color: #4d627c;
@@ -171,7 +164,6 @@
             border-color: #b8cde0;
         }
 
-        /* 在每个卡片上添加一个微妙的箭头指示 */
         .card-footer {
             margin-top: 1.2rem;
             display: flex;
@@ -188,7 +180,6 @@
             transform: translateX(5px);
         }
 
-        /* 页脚 */
         .footer {
             margin-top: 4rem;
             text-align: center;
@@ -220,283 +211,217 @@
             color: #0f1e2e;
         }
 
-        /* 移动端调整 */
         @media (max-width: 600px) {
-            body {
-                padding: 1.5rem 1rem;
-            }
-
-            .header h1 {
-                font-size: 2rem;
-            }
-
-            .nav-grid {
-                gap: 1.2rem;
-            }
-
-            .card-link {
-                padding: 1.4rem 1.4rem 1.2rem 1.4rem;
-            }
-
-            .card-title {
-                font-size: 1.3rem;
-            }
-
-            .card-icon {
-                font-size: 2rem;
-                margin-bottom: 0.8rem;
-            }
-
-            .card-url {
-                font-size: 0.8rem;
-                padding: 0.5rem 0.9rem;
-            }
-
-            .card-desc {
-                font-size: 0.85rem;
-            }
+            body { padding: 1.5rem 1rem; }
+            .header h1 { font-size: 2rem; }
+            .nav-grid { gap: 1.2rem; }
+            .card-link { padding: 1.4rem 1.4rem 1.2rem 1.4rem; }
+            .card-title { font-size: 1.3rem; }
+            .card-icon { font-size: 2rem; margin-bottom: 0.8rem; }
+            .card-url { font-size: 0.8rem; padding: 0.5rem 0.9rem; }
+            .card-desc { font-size: 0.85rem; }
         }
     </style>
 </head>
 <body>
     <div class="navigation-container">
-        <!-- 头部：标题「你小子导航」 -->
         <div class="header">
             <h1>
                 🧭 你小子导航
-                <span>16 个站点</span>
+                <span>17 个站点</span>
             </h1>
             <div class="subhead">James 的宝藏入口 · 一键直达</div>
         </div>
 
-        <!-- 导航卡片网格 -->
         <div class="nav-grid">
-            <!-- 1. xiaobao —— 校宝 -->
+            <!-- 1. xiaobao -->
             <div class="nav-card">
                 <a href="https://james-2015.github.io/xiaobao" class="card-link" target="_blank" rel="noopener noreferrer">
                     <div class="card-icon">🍼</div>
-                    <div class="card-title">
-                        校宝
-                        <span class="badge">xiaobao</span>
-                    </div>
+                    <div class="card-title">校宝 <span class="badge">xiaobao</span></div>
                     <div class="card-desc">校宝系统 · 学校管理平台</div>
                     <div class="card-url">james-2015.github.io/xiaobao</div>
                     <div class="card-footer">↗</div>
                 </a>
             </div>
 
-            <!-- 2. campus —— 学校搭建 -->
+            <!-- 2. campus -->
             <div class="nav-card">
                 <a href="https://james-2015.github.io/campus" class="card-link" target="_blank" rel="noopener noreferrer">
                     <div class="card-icon">🏫</div>
-                    <div class="card-title">
-                        学校搭建
-                        <span class="badge">campus</span>
-                    </div>
+                    <div class="card-title">学校搭建 <span class="badge">campus</span></div>
                     <div class="card-desc">学校搭建 · 校园项目展示</div>
                     <div class="card-url">james-2015.github.io/campus</div>
                     <div class="card-footer">↗</div>
                 </a>
             </div>
 
-            <!-- 3. map —— NWEA MAP Growth 模拟题 -->
+            <!-- 3. map -->
             <div class="nav-card">
                 <a href="https://james-2015.github.io/map" class="card-link" target="_blank" rel="noopener noreferrer">
                     <div class="card-icon">🗺️</div>
-                    <div class="card-title">
-                        MAP 模拟
-                        <span class="badge">map</span>
-                    </div>
+                    <div class="card-title">MAP 模拟 <span class="badge">map</span></div>
                     <div class="card-desc">NWEA MAP Growth 模拟题 · 练习与备考</div>
                     <div class="card-url">james-2015.github.io/map</div>
                     <div class="card-footer">↗</div>
                 </a>
             </div>
 
-            <!-- 4. dino —— 恐龙 -->
+            <!-- 4. dino -->
             <div class="nav-card">
                 <a href="https://james-2015.github.io/dino" class="card-link" target="_blank" rel="noopener noreferrer">
                     <div class="card-icon">🦖</div>
-                    <div class="card-title">
-                        恐龙
-                        <span class="badge">dino</span>
-                    </div>
+                    <div class="card-title">恐龙 <span class="badge">dino</span></div>
                     <div class="card-desc">恐龙小游戏 · 跳跃冒险</div>
                     <div class="card-url">james-2015.github.io/dino</div>
                     <div class="card-footer">↗</div>
                 </a>
             </div>
 
-            <!-- 5. email —— 邮件加密系统 -->
+            <!-- 5. email -->
             <div class="nav-card">
                 <a href="https://james-2015.github.io/email" class="card-link" target="_blank" rel="noopener noreferrer">
                     <div class="card-icon">✉️</div>
-                    <div class="card-title">
-                        邮件加密
-                        <span class="badge">email</span>
-                    </div>
+                    <div class="card-title">邮件加密 <span class="badge">email</span></div>
                     <div class="card-desc">邮件加密系统 · 安全通讯</div>
                     <div class="card-url">james-2015.github.io/email</div>
                     <div class="card-footer">↗</div>
                 </a>
             </div>
 
-            <!-- 6. contra-mario —— 魂斗罗·马里奥 -->
+            <!-- 6. contra-mario -->
             <div class="nav-card">
                 <a href="https://james-2015.github.io/contra-mario" class="card-link" target="_blank" rel="noopener noreferrer">
                     <div class="card-icon">🎮</div>
-                    <div class="card-title">
-                        魂斗罗·马里奥
-                        <span class="badge">contra-mario</span>
-                    </div>
+                    <div class="card-title">魂斗罗·马里奥 <span class="badge">contra-mario</span></div>
                     <div class="card-desc">经典混搭 · 射击闯关</div>
                     <div class="card-url">james-2015.github.io/contra-mario</div>
                     <div class="card-footer">↗</div>
                 </a>
             </div>
 
-            <!-- 7. code-runner —— 代码运行器 -->
+            <!-- 7. code-runner -->
             <div class="nav-card">
                 <a href="https://james-2015.github.io/code-runner" class="card-link" target="_blank" rel="noopener noreferrer">
                     <div class="card-icon">⚡</div>
-                    <div class="card-title">
-                        代码运行器
-                        <span class="badge">code-runner</span>
-                    </div>
+                    <div class="card-title">代码运行器 <span class="badge">code-runner</span></div>
                     <div class="card-desc">在线代码运行 · 即时执行</div>
                     <div class="card-url">james-2015.github.io/code-runner</div>
                     <div class="card-footer">↗</div>
                 </a>
             </div>
 
-            <!-- 8. whiteboard —— 白板 -->
+            <!-- 8. whiteboard -->
             <div class="nav-card">
                 <a href="https://james-2015.github.io/whiteboard" class="card-link" target="_blank" rel="noopener noreferrer">
                     <div class="card-icon">🧑‍🏫</div>
-                    <div class="card-title">
-                        白板
-                        <span class="badge">whiteboard</span>
-                    </div>
+                    <div class="card-title">白板 <span class="badge">whiteboard</span></div>
                     <div class="card-desc">在线白板 · 协作绘图</div>
                     <div class="card-url">james-2015.github.io/whiteboard</div>
                     <div class="card-footer">↗</div>
                 </a>
             </div>
 
-            <!-- 9. pronouncer —— 发音器 -->
+            <!-- 9. pronouncer -->
             <div class="nav-card">
                 <a href="https://james-2015.github.io/pronouncer" class="card-link" target="_blank" rel="noopener noreferrer">
                     <div class="card-icon">🗣️</div>
-                    <div class="card-title">
-                        发音器
-                        <span class="badge">pronouncer</span>
-                    </div>
+                    <div class="card-title">发音器 <span class="badge">pronouncer</span></div>
                     <div class="card-desc">单词发音 · 语音练习</div>
                     <div class="card-url">james-2015.github.io/pronouncer</div>
                     <div class="card-footer">↗</div>
                 </a>
             </div>
 
-            <!-- 10. hanoi —— 汉诺塔 -->
+            <!-- 10. hanoi -->
             <div class="nav-card">
                 <a href="https://james-2015.github.io/hanoi" class="card-link" target="_blank" rel="noopener noreferrer">
                     <div class="card-icon">🏗️</div>
-                    <div class="card-title">
-                        汉诺塔
-                        <span class="badge">hanoi</span>
-                    </div>
+                    <div class="card-title">汉诺塔 <span class="badge">hanoi</span></div>
                     <div class="card-desc">经典益智 · 递归挑战</div>
                     <div class="card-url">james-2015.github.io/hanoi</div>
                     <div class="card-footer">↗</div>
                 </a>
             </div>
 
-            <!-- 11. timer —— 计时器 -->
+            <!-- 11. timer -->
             <div class="nav-card">
                 <a href="https://james-2015.github.io/timer" class="card-link" target="_blank" rel="noopener noreferrer">
                     <div class="card-icon">⏱️</div>
-                    <div class="card-title">
-                        计时器
-                        <span class="badge">timer</span>
-                    </div>
+                    <div class="card-title">计时器 <span class="badge">timer</span></div>
                     <div class="card-desc">倒计时 · 时间管理</div>
                     <div class="card-url">james-2015.github.io/timer</div>
                     <div class="card-footer">↗</div>
                 </a>
             </div>
 
-            <!-- 12. dictionary —— 词典 -->
+            <!-- 12. dictionary -->
             <div class="nav-card">
                 <a href="https://james-2015.github.io/dictionary" class="card-link" target="_blank" rel="noopener noreferrer">
                     <div class="card-icon">📖</div>
-                    <div class="card-title">
-                        词典
-                        <span class="badge">dictionary</span>
-                    </div>
+                    <div class="card-title">词典 <span class="badge">dictionary</span></div>
                     <div class="card-desc">在线查词 · 释义与例句</div>
                     <div class="card-url">james-2015.github.io/dictionary</div>
                     <div class="card-footer">↗</div>
                 </a>
             </div>
 
-            <!-- 13. world-map —— 世界地图 -->
+            <!-- 13. world-map -->
             <div class="nav-card">
                 <a href="https://james-2015.github.io/world-map" class="card-link" target="_blank" rel="noopener noreferrer">
                     <div class="card-icon">🌍</div>
-                    <div class="card-title">
-                        世界地图
-                        <span class="badge">world-map</span>
-                    </div>
+                    <div class="card-title">世界地图 <span class="badge">world-map</span></div>
                     <div class="card-desc">全球地图 · 地理探索</div>
                     <div class="card-url">james-2015.github.io/world-map</div>
                     <div class="card-footer">↗</div>
                 </a>
             </div>
 
-            <!-- 14. number —— 数字 -->
+            <!-- 14. number -->
             <div class="nav-card">
                 <a href="https://james-2015.github.io/number" class="card-link" target="_blank" rel="noopener noreferrer">
                     <div class="card-icon">🔢</div>
-                    <div class="card-title">
-                        数字
-                        <span class="badge">number</span>
-                    </div>
+                    <div class="card-title">数字 <span class="badge">number</span></div>
                     <div class="card-desc">数字工具 · 趣味探索</div>
                     <div class="card-url">james-2015.github.io/number</div>
                     <div class="card-footer">↗</div>
                 </a>
             </div>
 
-            <!-- 15. search-engine —— 搜索引擎 -->
+            <!-- 15. search-engine -->
             <div class="nav-card">
                 <a href="https://james-2015.github.io/search-engine" class="card-link" target="_blank" rel="noopener noreferrer">
                     <div class="card-icon">🔍</div>
-                    <div class="card-title">
-                        搜索引擎
-                        <span class="badge">search-engine</span>
-                    </div>
+                    <div class="card-title">搜索引擎 <span class="badge">search-engine</span></div>
                     <div class="card-desc">自定义搜索 · 快速查找</div>
                     <div class="card-url">james-2015.github.io/search-engine</div>
                     <div class="card-footer">↗</div>
                 </a>
             </div>
 
-            <!-- 16. nixiaozi —— 你小子（新增） -->
+            <!-- 16. nixiaozi -->
             <div class="nav-card">
                 <a href="https://james-2015.github.io/nixiaozi" class="card-link" target="_blank" rel="noopener noreferrer">
                     <div class="card-icon">🧑‍💻</div>
-                    <div class="card-title">
-                        你小子
-                        <span class="badge">nixiaozi</span>
-                    </div>
+                    <div class="card-title">你小子 <span class="badge">nixiaozi</span></div>
                     <div class="card-desc">你小子编程 · 趣味语言</div>
                     <div class="card-url">james-2015.github.io/nixiaozi</div>
                     <div class="card-footer">↗</div>
                 </a>
             </div>
+
+            <!-- 17. catmario（新增） -->
+            <div class="nav-card">
+                <a href="https://james-2015.github.io/catmario" class="card-link" target="_blank" rel="noopener noreferrer">
+                    <div class="card-icon">🐱</div>
+                    <div class="card-title">猫里奥 <span class="badge">catmario</span></div>
+                    <div class="card-desc">猫里奥 32关 · 手绘地图与机关闯关</div>
+                    <div class="card-url">james-2015.github.io/catmario</div>
+                    <div class="card-footer">↗</div>
+                </a>
+            </div>
         </div>
 
-        <!-- 页脚 -->
         <div class="footer">
             <p>
                 🌐 所有链接均在新标签页打开 ·
